@@ -27,7 +27,7 @@ DevOps engineer going deeper into security. I have operated and audited real pla
   Hyperledger Fabric with post-quantum cryptography. Network forensics on the testbed: decrypted TLS 1.3 traffic by patching Fabric and Fabric-CA (Go) to export session keys via `SSLKEYLOGFILE`.
 - **DevOps Engineer** · SmartSuite, LabCoMu/UFRN · Oct 2025 – Aug 2026
   Security governance audit across 20+ platform tools (Kubernetes RBAC, HashiCorp Vault, GitLab, PostgreSQL, RabbitMQ, Grafana…), surfacing over-privileged superusers, never-expiring tokens and unknown service accounts, analyzed against MITRE ATT&CK. Migrated workloads from AWS to self-managed servers.
-- **Research fellow, ChangePilot AI** · UFRN × Dell Technologies · 2026
+- **DevOps Engineer, ChangePilot AI** · UFRN · 2026
   LLM agent that automates ITIL 4 change enablement: CI/CD integration and deployment of agents and MCP servers.
 
 ## Featured work
